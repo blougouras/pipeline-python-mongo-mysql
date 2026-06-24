@@ -1,0 +1,27 @@
+# Variáveis de ambiente — NUNCA versionar
+.env
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Dados — CSVs gerados pelo pipeline (não versionar arquivos de saída)
+data/*.csv
+
+# Jupyter Notebooks — checkpoints gerados automaticamente
+.ipynb_checkpoints/
+
+# Logs
+*.log
